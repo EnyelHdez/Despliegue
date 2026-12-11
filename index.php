@@ -1,9 +1,9 @@
 <?php
 // ---------- Configuración de la conexión ----------
-$host = 'j3i117.h.filess.io';
-$db   = 'Contactos_firmblood';
-$user = 'Contactos_firmblood';
-$pass = 'cbbb7c464e0b3de907808fffa5d245bf99a214f5';
+$host = 'ep-dark-frost-b424eru7-pooler.c-6.us-east-2.aws.neon.tech';
+$db   = 'user';
+$user = 'neondb_owner';
+$pass = 'npg_uk3BEU7YhSRq';
 
 $mensaje = '';
 $error   = '';
