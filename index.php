@@ -1,9 +1,9 @@
 <?php
 // ---------- Configuración de la conexión ----------
-$host = 'localhost';
-$db   = 'mi_base';
-$user = 'web_user';
-$pass = 'cambia_esta_clave';
+$host = 'j3i117.h.filess.io';
+$db   = 'Contactos_firmblood';
+$user = 'Contactos_firmblood';
+$pass = 'cbbb7c464e0b3de907808fffa5d245bf99a214f5';
 
 $mensaje = '';
 $error   = '';
