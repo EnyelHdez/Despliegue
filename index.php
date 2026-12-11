@@ -1,9 +1,9 @@
 <?php
 // ---------- Configuración de la conexión ----------
-$host = 'j3i117.h.filess.io';
-$db   = 'Contactos_firmblood';
-$user = 'Contactos_firmblood';
-$pass = 'cbbb7c464e0b3de907808fffa5d245bf99a214f5';
+$host = 'oxix3o.h.filess.io';
+$db   = 'Test_artfreeany';
+$user = 'Test_artfreeany';
+$pass = '374df37b5f951885af826b8440f4a4298e65a1ef';
 
 $mensaje = '';
 $error   = '';
